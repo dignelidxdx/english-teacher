@@ -1,6 +1,6 @@
 export const contactConfig = {
   // Use digits only, including the country code.
-  whatsappNumber: '5491173667901',
+  whatsappNumber: '5491156363720',
   calendarBookingUrl:
     import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL ??
     'https://calendar.app.google/MrZrCrh13ncweMap6',
