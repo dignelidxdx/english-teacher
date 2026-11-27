@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --color-canvas: #f7eeeb;
+  --color-surface: #fffdfc;
+  --color-text: #263445;
+  --color-primary: #112e52;
+  --color-highlight: #d9eaf3;
+  --color-accent-blue: #79a6c5;
+  --color-accent-gold: #f2bd4a;
+  --color-border: #d8c9c5;
+  --font-body: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 1.25rem 3.5rem rgb(17 46 82 / 10%);
+  --content-width: 72rem;
+}
