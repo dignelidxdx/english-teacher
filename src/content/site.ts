@@ -23,7 +23,7 @@ export interface FrequentlyAskedQuestion {
 }
 
 export const brand = {
-  name: 'Inglés con confianza',
+  name: 'Inglés con Vero',
   eyebrow: 'CLASES ONLINE · A1—B2',
   headline: 'Tu próximo objetivo también puede hablar inglés.',
   introduction:

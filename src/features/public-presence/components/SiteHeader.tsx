@@ -16,7 +16,7 @@ export function SiteHeader() {
     <header className="site-header">
       <a className="wordmark" href="#inicio" aria-label={`${brand.name}, inicio`}>
         <svg className="wordmark__sparkle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v8m0 6v8M1 12h8m6 0h8M4.2 4.2l4.1 4.1m7.4 7.4 4.1 4.1m0-15.6-4.1 4.1m-7.4 7.4-4.1 4.1" /></svg>
-        <span>inglés <em>con confianza</em></span>
+        <span>inglés con <em>Vero</em></span>
       </a>
       <nav className="site-nav" aria-label="Navegación principal">
         {navigation.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}

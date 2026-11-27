@@ -54,7 +54,7 @@ Treat these as supplied content; have the teacher review the final wording befor
 
 ## Page sections and content
 
-1. **Navigation:** text brand placeholder based on “Aprende inglés con confianza”; section links and a primary contact action when configured.
+1. **Navigation:** “Inglés con Vero” wordmark; section links and a primary contact action when configured.
 2. **Hero:** concise learner-centered headline, online/A1–B2 context, two internal calls to action, and the supplied teacher portrait.
 3. **Learning approach:** speaking, practical vocabulary, simplified grammar, and personalized lessons.
 4. **Services:** one-to-one classes, mentoring, and interview preparation; descriptions use only approved facts.
