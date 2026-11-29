@@ -86,11 +86,11 @@ export function ContactSection() {
       <div className="section-wrap contact__card">
         <div>
           <p className="eyebrow eyebrow--light">Tu siguiente paso</p>
-          <h2 id="contact-title">Hablemos de lo que quieres <em>lograr.</em></h2>
-          <p>Cuéntame cuál es tu objetivo y vemos juntas qué tipo de clase puede acompañarte.</p>
+          <h2 id="contact-title">Hablemos de lo que te gustaría <em>lograr.</em></h2>
+          <p>Cuéntame qué te gustaría lograr con tu inglés y te ayudo a elegir la clase que mejor se adapte a ti.</p>
         </div>
         {whatsappUrl ? (
-          <a className="button button--whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> Escribirme por WhatsApp <span aria-hidden="true">↗</span></a>
+          <a className="button button--whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
         ) : bookingUrl ? (
           <a className="button button--primary" href={bookingUrl} target="_blank" rel="noopener noreferrer">Reservar una clase <span aria-hidden="true">↗</span></a>
         ) : (

@@ -2,8 +2,8 @@ import { brand } from '../../../content/site'
 import { getCalendarBookingUrl, getWhatsAppUrl } from '../../../config/contact'
 
 const navigation = [
-  { href: '#servicios', label: 'Clases' },
   { href: '#metodo', label: 'Mi enfoque' },
+  { href: '#servicios', label: 'Clases' },
   { href: '#profesora', label: 'Sobre mí' },
   { href: '#preguntas', label: 'Preguntas' },
 ]

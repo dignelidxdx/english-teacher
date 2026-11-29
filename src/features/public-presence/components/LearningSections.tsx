@@ -32,7 +32,16 @@ export function ServicesSection() {
         <div className="service-grid">
           {services.map((service) => (
             <article className="service-card" key={service.number}>
-              <div className="service-card__topline"><span className="service-card__number">{service.number}</span><span className="service-card__icon" aria-hidden="true">{service.icon}</span></div>
+              <div className="service-card__topline">
+                <span className="service-card__number">{service.number}</span>
+                <span className="service-card__icon" aria-hidden="true">
+                  {service.icon === 'person' ? (
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" /><path d="M5 20c.4-3.5 3.2-5.5 7-5.5s6.6 2 7 5.5" /></svg>
+                  ) : service.icon === 'briefcase' ? (
+                    <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2" /><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2" /></svg>
+                  ) : service.icon}
+                </span>
+              </div>
               <h3>{service.title}</h3><p>{service.description}</p>
               <div className="service-card__footer"><span>{service.detail}</span><a href="#contacto" aria-label={`Consultar por ${service.title}`}><span aria-hidden="true">↗</span></a></div>
             </article>
@@ -47,7 +56,7 @@ export function GoalsSection() {
   return (
     <section className="goals section-pad" aria-labelledby="goals-title">
       <div className="section-wrap goals__inner">
-        <div className="goals__intro"><p className="eyebrow eyebrow--light">Tu inglés, tus razones</p><h2 id="goals-title">¿Qué te gustaría<br /><em>poder hacer?</em></h2><p>No hay una sola forma de aprender. Empezamos por lo que te importa a ti.</p></div>
+        <div className="goals__intro"><p className="eyebrow eyebrow--light">Tu inglés, tus razones</p><h2 id="goals-title">¿Qué te gustaría<br /><em>lograr con tu inglés?</em></h2><p>No hay una sola forma de aprender. Por eso, cada clase se adapta a tu nivel y a tus objetivos.</p></div>
         <div className="goal-grid">
           {learningGoals.map((goal, index) => (
             <article className={`goal-card goal-card--${index + 1}`} key={goal.title}>

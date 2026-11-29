@@ -1,17 +1,18 @@
 :root {
   color-scheme: light;
-  --color-canvas: #f7eeeb;
-  --color-surface: #fffdfc;
-  --color-text: #263445;
-  --color-primary: #112e52;
-  --color-highlight: #d9eaf3;
-  --color-accent-blue: #79a6c5;
-  --color-accent-gold: #f2bd4a;
-  --color-border: #d8c9c5;
+  --color-canvas: #faf6fb;
+  --color-surface: #fffdff;
+  --color-text: #332b3d;
+  --color-primary: #50365f;
+  --color-highlight: #ede2f2;
+  --color-accent-lilac: #8b54a5;
+  --color-accent-rose: #e6c2d8;
+  --color-status-online: #43b872;
+  --color-border: #ddd2e4;
   --font-body: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-display: Georgia, "Times New Roman", serif;
   --radius-card: 1.5rem;
   --radius-pill: 999px;
-  --shadow-soft: 0 1.25rem 3.5rem rgb(17 46 82 / 10%);
+  --shadow-soft: 0 1.25rem 3.5rem rgb(80 54 95 / 10%);
   --content-width: 72rem;
 }

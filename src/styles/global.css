@@ -33,7 +33,7 @@ img {
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-accent-gold);
+  outline: 3px solid var(--color-accent-rose);
   outline-offset: 4px;
 }
 

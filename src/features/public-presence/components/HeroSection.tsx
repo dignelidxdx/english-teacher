@@ -19,13 +19,13 @@ export function HeroSection() {
           )}
         </div>
         <ul className="hero__facts" aria-label="Características de las clases">
-          <li>Niveles A1—B2</li><li>Online</li><li>Español e inglés</li>
+          <li>Niveles A1—B2</li><li>Online</li><li>Español e inglés</li><li>Conversacional</li>
         </ul>
       </div>
       <div className="hero__visual">
         <div className="hero__sun" aria-hidden="true" />
         <div className="portrait-frame">
-          <img className="portrait-frame__image" src="/images/teacher-profile.png" alt="Yenny, profesora de inglés, con anteojos transparentes en su espacio de estudio." width="1070" height="1427" fetchPriority="high" />
+          <img className="portrait-frame__image" src="/images/vero-classroom.jpeg" alt="Vero, profesora de inglés, en su espacio de estudio con una chaqueta lila." width="1254" height="1254" fetchPriority="high" />
         </div>
         <div className="portrait-note"><span className="portrait-note__icon" aria-hidden="true">✳</span><span>Aprendemos,<br />crecemos juntos</span></div>
         <span className="hero__orbit hero__orbit--one" aria-hidden="true">hello!</span>

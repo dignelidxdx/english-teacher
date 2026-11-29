@@ -6,7 +6,7 @@ A Spanish-first website for an online English teacher. It presents personalized 
 
 - React + TypeScript
 - Vite
-- Plain CSS with design tokens based on the teacher's supplied promotional artwork
+- Plain CSS with a lilac palette drawn from the teacher's latest portrait
 
 ## Run locally
 

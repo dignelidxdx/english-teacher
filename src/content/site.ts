@@ -55,28 +55,28 @@ export const services: readonly Service[] = [
     title: 'Clases uno a uno',
     description: 'Un espacio personal para trabajar el inglés desde tu nivel y tus objetivos.',
     detail: 'A1—B2 · Online',
-    icon: '01',
+    icon: 'person',
   },
   {
     number: '02',
     title: 'Mentorías de inglés',
     description: 'Acompañamiento para darle dirección a tu aprendizaje y practicar con confianza.',
     detail: 'Personalizadas · Online',
-    icon: '↗',
+    icon: '✳',
   },
   {
     number: '03',
     title: 'Entrevistas de trabajo',
     description: 'Preparación enfocada en presentar tu experiencia y expresarte en inglés.',
     detail: 'Objetivo profesional · Online',
-    icon: '✳',
+    icon: 'briefcase',
   },
 ]
 
 export const learningGoals: readonly LearningGoal[] = [
-  { title: 'Viajar', description: 'Sentirte más preparada para comunicarte en el camino.', icon: '✈' },
-  { title: 'Crecer en tu trabajo', description: 'Practicar el inglés para nuevas oportunidades.', icon: '↗' },
-  { title: 'Disfrutar en inglés', description: 'Acercarte a películas, series y canciones.', icon: '♫' },
+  { title: 'Viajar', description: 'Comunícate en inglés con más confianza durante tus viajes.', icon: '✈' },
+  { title: 'Crecer en tu trabajo', description: 'Fortalece tu inglés para avanzar profesionalmente.', icon: '↗' },
+  { title: 'Disfrutar en inglés', description: 'Disfruta de tus películas, series y canciones favoritas en inglés.', icon: '♫' },
   { title: 'Hablar con confianza', description: 'Animarte a participar en conversaciones reales.', icon: '“ ”' },
 ]
 

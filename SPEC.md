@@ -35,13 +35,14 @@ The business outcome is to turn relevant visits into useful learner inquiries. C
 
 ## Confirmed product facts
 
-From the user's description and the teacher's supplied promotional post:
+From the user's description, promotional artwork, and latest teacher portrait:
 
 - Classes are online and personalized to the learner's objective.
 - Offers include one-to-one English classes, mentoring, and preparation for job interviews.
 - The post presents levels A1–B2 and says classes may be in English and Spanish.
 - The advertised learning approach emphasizes speaking from the first lesson, simplified grammar, real conversations, useful vocabulary, and personalized classes.
 - The user clarified the teaching sequence: begin with conversation and the learner's goal, give constructive corrections, then layer vocabulary, phrasal verbs, verb tenses, and grammar as needed.
+- The latest supplied portrait is the hero image and sets the updated lilac and rose palette.
 - Example learner goals include travel, work opportunities, understanding films/music, and speaking with more confidence.
 
 Treat these as supplied content; have the teacher review the final wording before public launch.
@@ -114,31 +115,30 @@ Add hooks, utilities, services, types, or shared UI only when real reusable beha
 
 ## Visual direction and palette
 
-The supplied promotional post sets the palette. Hex values are approximate visual estimates and can be refined from original brand files. Use the post for color/tone cues only; do not copy its composition, copy, flags, or decorative assets.
+The supplied teacher portrait and its lilac blazer set the updated palette. Hex values are approximate visual estimates and can be refined from original brand files. Use the image for color/tone cues only; do not copy its composition or embedded promotional copy as website content.
 
 | Token | Hex | Use |
 |---|---|---|
-| `color-canvas` | `#F7EEEB` | Warm blush background |
-| `color-surface` | `#FFFDFC` | Cards and reading surfaces |
-| `color-text` | `#263445` | Body text |
-| `color-primary` | `#112E52` | Headings, navigation, primary buttons |
-| `color-highlight` | `#D9EAF3` | Pale blue content highlights |
-| `color-accent-blue` | `#79A6C5` | Decorative strokes and icons; avoid white text on this color |
-| `color-accent-gold` | `#F2BD4A` | Small decorative emphasis; pair with dark text if used behind text |
-| `color-border` | `#D8C9C5` | Subtle separators and outlines |
+| `color-canvas` | `#FAF6FB` | Pale lilac page background |
+| `color-surface` | `#FFFDFF` | Cards and reading surfaces |
+| `color-text` | `#332B3D` | Body text |
+| `color-primary` | `#50365F` | Headings, navigation, primary buttons |
+| `color-highlight` | `#EDE2F2` | Soft lilac content highlights |
+| `color-accent-lilac` | `#8B54A5` | Decorative logo strokes and icons |
+| `color-accent-rose` | `#E6C2D8` | Small pink-lilac emphasis; pair with dark text |
+| `color-border` | `#DDD2E4` | Subtle separators and outlines |
 
-Calculated contrast ratios: primary navy on canvas **11.97:1**, body text on surface **12.48:1**, primary navy on pale blue **11.07:1**, white on primary navy **13.67:1**, white on medium blue **2.60:1**, navy on medium blue **5.25:1**, and dark text on gold **7.32:1**. Do not use white text on the medium blue. Recheck if tokens change.
+Calculated contrast ratios: primary violet on canvas **9.66:1**, body text on surface **13.35:1**, primary violet on pale lilac **8.24:1**, white on primary violet **10.32:1**, and body text on rose **8.41:1**. Recheck if tokens change.
 
-Overall tone: warm, confident, and personal; editorial serif display headings paired with a readable system sans-serif body, rounded cards, soft wave/curve transitions, and restrained sparkle/line accents. Use the teacher's portrait prominently but do not alter her appearance. The second supplied photo is not needed in the first composition.
+Overall tone: warm, confident, and personal; editorial serif display headings paired with a readable system sans-serif body, rounded cards, soft wave/curve transitions, and restrained sparkle/line accents. Use the latest lilac portrait in the hero and preserve the teacher's appearance.
 
 ## Open questions for launch configuration
 
-- Teacher's preferred public name, short verified bio, and any credentials she wants displayed.
+- Short verified bio and any credentials the teacher wants displayed.
 - WhatsApp number in international format and approved prefilled message.
-- Public Google Calendar booking URL/embed code, appointment length, schedule rules, and time zone.
+- Google Calendar inline embed code, appointment length, schedule rules, and time zone.
 - Whether the public site should be Spanish-only or bilingual.
 - Pricing policy, if prices should be displayed.
-- Whether the teacher wants the supplied portrait used as the website hero and whether another web-ready photo is preferred.
 - Hosting provider and domain, if deployment is later requested.
 
 ## Verification
