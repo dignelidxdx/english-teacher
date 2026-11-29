@@ -29,7 +29,7 @@ export function AvailabilitySection() {
               <span className="calendar-pending__icon" aria-hidden="true">◷</span>
               <p className="eyebrow">Agenda online</p>
               <h3>Encuentra un horario para ti.</h3>
-              <p>Consulta los horarios disponibles y reserva tu clase en la página segura de Google Calendar.</p>
+              <p>Consulta los horarios disponibles y reserva tu clase directamente en Google Calendar.</p>
               <a className="button button--primary" href={bookingUrl} target="_blank" rel="noopener noreferrer">Abrir agenda de reservas <span aria-hidden="true">↗</span></a>
             </div>
           ) : (

@@ -3,7 +3,7 @@ export const contactConfig = {
   whatsappNumber: '5491156363720',
   calendarBookingUrl:
     import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL ??
-    'https://calendar.app.google/MrZrCrh13ncweMap6',
+    'https://calendar.app.google/f1iC2EMYdC1H35B56',
   calendarEmbedUrl: import.meta.env.VITE_GOOGLE_CALENDAR_EMBED_URL ?? '',
   whatsappMessage: 'Hola, vi tu página y me gustaría consultar por clases de inglés personalizadas.',
 } as const
